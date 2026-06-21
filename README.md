@@ -8,7 +8,7 @@ For now, I'm just learning Python. I'll likely eventually learn some other langu
 
 Currently taking it one project at a time. That is, until multiple projects exist and I'm tweaking them constantly. I'll just be doing things whenever I feel like it, so I couldn't say what I may end up doing.
 
-Not quite looking to collaborate at the moment. Open to comments and criticism, I will most likely look at them, but in all honestly I'm awkward as sh** so may not respond. Anything and everything constructive is appreciated though. <3
+Not quite looking to collaborate at the moment. Open to comments and criticism, I will most likely look at them, but in all honestly I'm awkward as sh** so may not respond. Anything and everything constructive is appreciated though. c:
 
 Oh, wait.. you were looking for something more personal? Uh. I don't think here is quite the place for that. Some things will likely be revealed once I put projects out there, but I'm not just telling anyone anything. That'd be a little too easy, wouldn't it?
 
